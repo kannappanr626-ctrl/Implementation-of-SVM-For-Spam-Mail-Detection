@@ -1,41 +1,46 @@
-Implementation-of-SVM-For-Spam-Mail-Detection
-AIM:
+# Implementation-of-SVM-For-Spam-Mail-Detection
+
+## AIM:
 To write a program to implement the SVM For Spam Mail Detection.
 
-Equipments Required:
-Hardware – PCs
-Anaconda – Python 3.7 Installation / Jupyter notebook
-Algorithm
-Import the required Python libraries.
+## Equipments Required:
+1. Hardware – PCs
+2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
-Load the spam mail dataset (spam.csv).
+## Algorithm
+1. Import the required Python libraries.
 
-Select the relevant columns (message and label).
+2. Load the spam mail dataset (spam.csv).
 
-Encode the class labels (spam = 1, ham = 0).
+3. Select the relevant columns (message and label).
 
-Visualize the distribution of spam and ham emails.
+4. Encode the class labels (spam = 1, ham = 0).
 
-Separate features (email text) and target labels.
+5. Visualize the distribution of spam and ham emails.
 
-Split the dataset into training and testing sets.
+6. Separate features (email text) and target labels.
 
-Convert text data into numerical features using TF-IDF.
+7. Split the dataset into training and testing sets.
 
-Initialize the Support Vector Machine classifier.
+8. Convert text data into numerical features using TF-IDF.
 
-Define hyperparameters and perform Grid Search for tuning.
+9. Initialize the Support Vector Machine classifier.
 
-Train the SVM model using the best parameters.
+10. Define hyperparameters and perform Grid Search for tuning.
 
-Predict the class labels for test data.
+11. Train the SVM model using the best parameters.
 
-Evaluate the model using accuracy, confusion matrix, and classification report.
+12. Predict the class labels for test data.
 
-Program:
-Program to implement SVM for Spam Mail Detection with Visualization
-Developed by: YUVARAJ K
-Register number: 212224250022
+13. Evaluate the model using accuracy, confusion matrix, and classification report.
+
+## Program:
+
+# Program to implement SVM for Spam Mail Detection with Visualization
+## Developed by: YUVARAJ K
+## Register number: 212224250022
+
+```
 # 1. Import Required Libraries
 import chardet
 import pandas as pd
@@ -119,27 +124,18 @@ plt.xlabel("Predicted Label")
 plt.ylabel("Actual Label")
 plt.show()
 
-Output:
-image f1704537-0707-4d13-9475-854c930bc6e3 ea1e03cd-4d2b-4852-8856-86e45d04c6d9 image 7fc6e378-1410-4359-ab60-be46bd99fbae
-Result:
-Thus the program to implement the SVM For Spam Mail Detection is written and verified using python programming.
+```
 
-About
-No description, website, or topics provided.
-Resources
-Readme
-License
-Activity
-Stars
-0 stars
-Watchers
-0 watching
-Forks
-1 fork
-Report repository
-Releases
-No releases published
-Packages
-No packages published
-Contributors
-No
+## Output:
+<img width="1075" height="662" alt="image" src="https://github.com/user-attachments/assets/62b6ef9b-9fbc-4104-87a5-057200e64dc6" />
+<img width="472" height="391" alt="f1704537-0707-4d13-9475-854c930bc6e3" src="https://github.com/user-attachments/assets/17f0eaab-e660-4505-935e-7b61165cf717" />
+
+<img width="549" height="391" alt="ea1e03cd-4d2b-4852-8856-86e45d04c6d9" src="https://github.com/user-attachments/assets/50d597b2-78cb-413c-adf8-bde7d74f1706" />
+
+<img width="602" height="230" alt="image" src="https://github.com/user-attachments/assets/0ea1e4b8-9eb1-41e1-8831-e3a7d431c575" />
+
+<img width="444" height="391" alt="7fc6e378-1410-4359-ab60-be46bd99fbae" src="https://github.com/user-attachments/assets/f1d5ef98-5d45-4ba6-9116-8ef0659e05ea" />
+
+
+## Result:
+Thus the program to implement the SVM For Spam Mail Detection is written and verified using python programming.
